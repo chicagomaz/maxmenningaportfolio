@@ -1,0 +1,123 @@
+[
+  {
+    "id": "url-shortener",
+    "title": "AWS Serverless URL Shortener",
+    "shortDescription": "Serverless URL shortener with real-time analytics and enterprise-grade features.",
+    "longDescription": "A production-ready, serverless URL shortening service that handles thousands of requests daily while providing comprehensive per-link analytics and anti-abuse measures. Built with Next.js and a fully serverless AWS backend (Lambda, DynamoDB, API Gateway), the system supports near real-time analytics via DynamoDB Streams and Lambda processors, and caches at the edge through CloudFront to keep requests under 100ms on average.\n\nThe architecture leverages AWS CDK for infrastructure as code, ensuring reproducible deployments and easy scaling. Cost optimizations including TTL retention and usage-based autoscaling reduced estimated infrastructure costs by approximately 67% versus a naive always-on container approach. The service implements comprehensive rate limiting, custom alias support, and detailed geographic and browser analytics.\n\nKey implementation highlights include connection pooling for efficient Lambda execution, DynamoDB GSI optimization for complex queries, and CloudWatch integration for real-time monitoring and alerting. The frontend provides an intuitive dashboard for URL management and analytics visualization.",
+    "metrics": {},
+    "features": [
+      "Real-time click tracking with geographic data",
+      "Custom branded aliases for URLs",
+      "RESTful API with full documentation",
+      "Rate limiting and abuse prevention",
+      "CloudWatch monitoring and alarms",
+      "90-day TTL retention policy",
+      "User management with API keys",
+      "Browser and referrer analytics"
+    ],
+    "techStack": [
+      "Next.js",
+      "TypeScript",
+      "AWS Lambda",
+      "Amazon DynamoDB",
+      "Amazon API Gateway",
+      "Amazon CloudFront",
+      "Amazon S3",
+      "AWS CloudWatch",
+      "AWS CDK",
+      "Tailwind CSS"
+    ],
+    "liveDemoUrl": "https://snipurl.dev",
+    "repoUrl": "",
+    "images": [
+      "/assets/url-shortener/hero.webp",
+      "/assets/url-shortener/arch.svg"
+    ],
+    "category": "Full-Stack",
+    "highlighted": true
+  },
+  {
+    "id": "saas-project-manager",
+    "title": "Multi-Tenant SaaS Platform",
+    "shortDescription": "Enterprise-grade project management platform with secure tenant isolation.",
+    "longDescription": "A secure, multi-tenant project management SaaS platform built with enterprise-grade architecture patterns and deployed on AWS infrastructure. This application demonstrates production-ready tenant isolation using PostgreSQL row-level security, comprehensive authentication and authorization flows, and scalable containerized deployment with AWS ECS Fargate.\n\nThe platform implements a sophisticated multi-tenant architecture where each organization's data is completely isolated at the database level through row-level security policies, while sharing the same application infrastructure for cost efficiency. JWT-based authentication integrates with AWS Cognito for secure user management, supporting role-based access control with Admin, Manager, and Member roles.\n\nInfrastructure is fully automated using Terraform, provisioning VPCs with private subnets, Application Load Balancers, ECS clusters with Fargate, RDS PostgreSQL with automated backups, and comprehensive CloudWatch monitoring. The CI/CD pipeline uses AWS CodePipeline and CodeBuild for automated testing and zero-downtime deployments. Security features include AWS WAF protection, encryption at rest and in transit, and AWS Secrets Manager for credential management.",
+    "metrics": {},
+    "features": [
+      "Multi-tenant architecture with row-level security",
+      "JWT authentication with AWS Cognito",
+      "Role-based access control (RBAC)",
+      "Real-time updates with React Query",
+      "Automated CI/CD pipeline",
+      "Infrastructure as Code with Terraform",
+      "Comprehensive CloudWatch monitoring",
+      "WAF protection and encryption",
+      "Auto-scaling ECS services",
+      "Automated backups and disaster recovery"
+    ],
+    "techStack": [
+      "Next.js 13",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "AWS ECS Fargate",
+      "AWS RDS",
+      "AWS Cognito",
+      "AWS API Gateway",
+      "AWS WAF",
+      "Terraform",
+      "Docker",
+      "Tailwind CSS",
+      "React Query"
+    ],
+    "liveDemoUrl": "https://frontend-5zf7cb78u-max-ms-projects-10026ac4.vercel.app",
+    "repoUrl": "",
+    "images": [
+      "/assets/saas-platform/hero.webp",
+      "/assets/saas-platform/arch.svg"
+    ],
+    "category": "Full-Stack",
+    "highlighted": true
+  },
+  {
+    "id": "realtime-chat",
+    "title": "Real-Time Chat Application",
+    "shortDescription": "Modern chat platform with real-time messaging and WebSocket subscriptions.",
+    "longDescription": "A modern, scalable real-time chat application built with Next.js 14 and AWS Amplify, showcasing advanced real-time communication patterns using GraphQL subscriptions and WebSocket connections. The platform supports both direct messaging and group conversations with features including file attachments, message reactions, read receipts, typing indicators, and online presence tracking.\n\nThe architecture leverages AWS AppSync for real-time GraphQL subscriptions, enabling instant message delivery without polling. Amazon DynamoDB provides fast, scalable storage for messages and user data, while Amazon S3 handles file attachments with presigned URLs for secure uploads. AWS Lambda functions implement business logic including authorization, notifications, and file processing.\n\nThe frontend utilizes Next.js 14's App Router for optimal performance with server-side rendering where appropriate and client-side interactivity for real-time features. The application demonstrates production-ready patterns including optimistic UI updates, error handling and retry logic, connection state management, and comprehensive testing with Jest and React Testing Library. Security is enforced through Cognito user pools, fine-grained AppSync resolvers, and input validation at all layers.",
+    "metrics": {},
+    "features": [
+      "Real-time messaging with AppSync subscriptions",
+      "Direct and group chat support",
+      "File attachments (images, PDFs up to 10MB)",
+      "Message reactions and emojis",
+      "Read receipts and delivery status",
+      "Typing indicators",
+      "Online presence and last seen",
+      "Push notifications",
+      "Responsive mobile design",
+      "Comprehensive test coverage"
+    ],
+    "techStack": [
+      "Next.js 14",
+      "TypeScript",
+      "AWS Amplify",
+      "AWS AppSync",
+      "GraphQL",
+      "AWS Cognito",
+      "Amazon DynamoDB",
+      "Amazon S3",
+      "AWS Lambda",
+      "Tailwind CSS",
+      "Jest",
+      "React Testing Library"
+    ],
+    "liveDemoUrl": "https://main.d7ehhm62v8bmp.amplifyapp.com/",
+    "repoUrl": "",
+    "images": [
+      "/assets/chat-app/hero.webp",
+      "/assets/chat-app/arch.svg"
+    ],
+    "category": "Full-Stack",
+    "highlighted": true
+  }
+]
