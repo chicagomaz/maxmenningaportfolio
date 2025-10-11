@@ -23,9 +23,9 @@ export default function Hero() {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
-            Full-stack cloud apps
+            Maximilian Menninga
             <br />
-            with Next.js & AWS
+            Full-Stack Nextjs/AWS developer
           </motion.h1>
 
           <motion.p
